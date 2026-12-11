@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# created by run_all.sh; the data is seeded so it can be rebuilt
+data/raw/*.csv
+data/processed/
+models/
+reports/figures/*
+!reports/figures/04_pr_curves.png
+!reports/figures/05_validation_curve.png
+!reports/figures/06_calibration.png
+!reports/figures/07_shap_summary.png
+!reports/figures/07_monitoring_dashboard.png
