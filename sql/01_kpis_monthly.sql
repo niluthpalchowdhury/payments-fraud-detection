@@ -1,4 +1,4 @@
--- KPI trend: volume, fraud rate in basis points (1 bp = 0.01%), and money lost. Fraud teams report in bps.
+-- KPI trend: volume, fraud rate in basis points (1 bp = 0.01%), and money lost.
 SELECT substr(txn_ts, 1, 7)                                   AS month,
        COUNT(*)                                               AS txns,
        SUM(is_fraud)                                          AS fraud_txns,
